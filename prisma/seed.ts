@@ -64,7 +64,7 @@ const events: Prisma.EventCreateInput[] = [
     ticketsUrl: "https://www.christusregnat.rw/ibweranganzo",
     isFeatured: true,
     edition: 3,
-    coverImage: "/events/choir-in-concert.jpg", // from christusregnat.rw; the trailer's still is mostly text
+    coverImage: "/events/ibweranganzo-2026/02.jpg", // the choir on stage that evening
   },
 ];
 
@@ -151,12 +151,25 @@ const eventDetails: Record<string, EventDetails> = {
     ],
   },
   "ibweranganzo-2026": {
+    // Sources: paradise.rw (year review, December 2026) and the choir's YouTube channel
     highlight: {
-      en: "The third edition celebrates the choir's 20th anniversary. Ticket sales support Dusangire Lunch, which gives school lunches to children from families in need.",
-      fr: "La troisième édition célèbre les 20 ans de la chorale. La vente des billets soutient Dusangire Lunch, qui offre le repas de midi à l'école aux enfants de familles modestes.",
-      rw: "Igitaramo cya gatatu cyizihiza isabukuru y'imyaka 20 ya korali. Amafaranga ava ku matike azashyigikira Dusangire Lunch, igaburira ku ishuri abana bo mu miryango itishoboye.",
+      en: "The third edition celebrated the choir's 20th anniversary. Christus Regnat began in 2006 at Centre Christus in Remera with fewer than 20 singers; twenty years later, it filled the evening with its own songs and works by other composers.",
+      fr: "La troisième édition a célébré les 20 ans de la chorale. Christus Regnat est née en 2006 au Centre Christus de Remera avec moins de 20 choristes ; vingt ans plus tard, elle a animé la soirée avec ses propres chants et des œuvres d'autres compositeurs.",
+      rw: "Igitaramo cya gatatu cyizihije isabukuru y'imyaka 20 ya korali. Christus Regnat yatangiye mu 2006 muri Centre Christus i Remera, ifite abaririmbyi batageze kuri 20; nyuma y'imyaka 20, yaririmbye indirimbo zayo n'iz'abandi bahanzi.",
     },
-    videos: [["fvq73O9uU1A", "iBweranganzo 2026 trailer", notASong]],
+    videos: [
+      ["bmGhUfk2N5Y", "Umunsi w'Uhoraho", { composer: "Wellars Bahati" }],
+      ["3w0t0SYVwxk", "Concert recap (IGIHE)", notASong],
+      ["oZO9-AVtqjg", "20th anniversary celebration (InyaRwanda TV)", notASong],
+      ["9julZC7aGjU", "Reactions after the concert (InyaRwanda TV)", notASong],
+      ["8Jwnxaboc-U", "Rehearsals before the concert (InyaRwanda TV)", notASong],
+      ["cZgxo8MNi7c", "Invitation to the concert (B&B)", notASong],
+    ],
+    // Photos by Olivier Mugwiza, paid for by the choir
+    photos: Array.from(
+      { length: 50 },
+      (_, i) => `/events/ibweranganzo-2026/${String(i + 1).padStart(2, "0")}.jpg`,
+    ),
   },
 };
 
